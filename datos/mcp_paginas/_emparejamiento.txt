@@ -1,4 +1,4 @@
-páginas convertidas: 2305 · emparejadas con el archivo: 2301 · con análisis profundo: 2275
+páginas convertidas: 2312 · emparejadas con el archivo: 2308 · con análisis profundo: 2281
 
 sin pareja en el archivo (4):
   20180511-M-Madrid_Masters-R16-Denis_Shapovalov-Kyle_Edmund.json
@@ -6,11 +6,12 @@ sin pareja en el archivo (4):
   20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas.json
   20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz.json
 
-no pasan el control de calidad (26):
+no pasan el control de calidad (27):
   19970113-M-Australian_Open-R128-Carlos_Moya-Boris_Becker.json: su punto a punto no reproduce el resultado oficial 5-7 7-6(4) 2-6 6-1 6-4
   20010312-M-Indian_Wells-QF-Nicolas_Lapentti-Andre_Agassi.json: su punto a punto no reproduce el resultado oficial 6-1 6-2
   20070115-M-Australian_Open-R128-Andy_Roddick-Jo_Wilfried_Tsonga.json: su punto a punto no reproduce el resultado oficial 6-7(18) 7-6(2) 6-2 6-3
   20230807-M-Canada_Masters-R64-Gregoire_Barrere-Matteo_Berrettini.json: su punto a punto no reproduce el resultado oficial 6-4 6-3
+  19930527-M-Roland_Garros-R64-Cedric_Pioline-Thomas_Muster.json: su punto a punto no reproduce el resultado oficial 7-6 2-6 6-4 6-2
   20170224-M-Rio_de_Janeiro-QF-Diego_Schwartzman-Dominic_Thiem.json: su punto a punto no reproduce el resultado oficial 6-2 6-3
   20241025-M-Basel-QF-Denis_Shapovalov-Giovanni_Mpetshi_Perricard.json: su punto a punto no reproduce el resultado oficial 6-7(7) 6-3 7-6(3)
   20000812-M-Cincinnati_Masters-SF-Tim_Henman-Gustavo_Kuerten.json: su punto a punto no reproduce el resultado oficial 6-7(11) 6-3 7-6(0)
