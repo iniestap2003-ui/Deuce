@@ -1,9 +1,11 @@
-Informe del robot · 2026-12-19 11:28
+Informe del robot · 2026-12-20 11:37
 robots.txt: leído
-lista de Tennis Abstract: 2991 KB · partidos masculinos: 10,388
-de nuestro archivo y aún sin tener: 2 (de Roland Garros 2026: 0)
-descargadas y convertidas: 0 · fallos de conexión: 2 · no interpretadas: 0
+lista de Tennis Abstract: 2992 KB · partidos masculinos: 10,390
+de nuestro archivo y aún sin tener: 4 (de Roland Garros 2027: 0)
+descargadas y convertidas: 0 · fallos de conexión: 2 · no interpretadas: 2
   sin conexión con 20140710-M-Bastad-R16-Victor_Hanescu-David_Ferrer.html: HTTP Error 404: Not Found
   sin conexión con 20150610-M-sHertogenbosch-R16-Vasek_Pospisil-Gilles_Muller.html: HTTP Error 404: Not Found
+     2 × página incompleta: la página no dice el resultado ('A d. B ...'): partido sin terminar o abandonado
+         p. ej. 20190809-M-Canada_Masters-R16-Rafael_Nadal-Guido_Pella.html
 apartadas de ejecuciones anteriores por no entenderse: 88 (se reintentan a los 14 días o al cambiar la versión del lector; lista en _fallos.txt)
-PENDIENTE: 88 páginas sin interpretar · 2 sin descargar por la conexión
+PENDIENTE: 90 páginas sin interpretar · 2 sin descargar por la conexión

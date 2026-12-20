@@ -86,4 +86,6 @@ version 3
 20140520-M-Dusseldorf-R32-Nikolay_Davydenko-Dudi_Sela.html 2026-12-10
 20140528-M-Roland_Garros-R64-Roger_Federer-Diego_Schwartzman.html 2026-12-10
 20151022-M-Vienna-R16-Jo_Wilfried_Tsonga-Lukas_Rosol.html 2026-12-10
+20190809-M-Canada_Masters-R16-Rafael_Nadal-Guido_Pella.html 2026-12-20
+20220223-M-Dubai-R16-Andy_Murray-Jannik_Sinner.html 2026-12-20
 20250818-M-Cincinnati_Masters-F-Jannik_Sinner-Carlos_Alcaraz.html 2026-12-10
