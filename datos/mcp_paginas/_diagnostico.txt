@@ -1,11 +1,9 @@
-Informe del robot · 2026-12-28 15:32
+Informe del robot · 2026-12-29 14:31
 robots.txt: leído
-lista de Tennis Abstract: 3002 KB · partidos masculinos: 10,415
-de nuestro archivo y aún sin tener: 4 (de Roland Garros 2027: 0)
-descargadas y convertidas: 0 · fallos de conexión: 2 · no interpretadas: 2
+lista de Tennis Abstract: 3003 KB · partidos masculinos: 10,415
+de nuestro archivo y aún sin tener: 2 (de Roland Garros 2027: 0)
+descargadas y convertidas: 0 · fallos de conexión: 2 · no interpretadas: 0
   sin conexión con 20140710-M-Bastad-R16-Victor_Hanescu-David_Ferrer.html: HTTP Error 404: Not Found
   sin conexión con 20150610-M-sHertogenbosch-R16-Vasek_Pospisil-Gilles_Muller.html: HTTP Error 404: Not Found
-     2 × página incompleta: la página no dice el resultado ('A d. B ...'): partido sin terminar o abandonado
-         p. ej. 20260424-M-Madrid_Masters-R32-Benjamin_Bonzi-Jannik_Sinner.html
-apartadas de ejecuciones anteriores por no entenderse: 112 (se reintentan a los 14 días o al cambiar la versión del lector; lista en _fallos.txt)
+apartadas de ejecuciones anteriores por no entenderse: 114 (se reintentan a los 14 días o al cambiar la versión del lector; lista en _fallos.txt)
 PENDIENTE: 114 páginas sin interpretar · 2 sin descargar por la conexión
