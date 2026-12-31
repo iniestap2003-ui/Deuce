@@ -3,6 +3,7 @@ version 3
 19940126-M-Australian_Open-QF-Stefan_Edberg-Thomas_Muster.html 2026-12-27
 19970615-M-Queens_Club-F-Mark_Philippoussis-Goran_Ivanisevic.html 2026-12-22
 19971114-M-Tour_Finals-RR-Michael_Chang-Jonas_Bjorkman.html 2026-12-21
+20030202-M-Milan-F-Yevgeny_Kafelnikov-Martin_Verkerk.html 2026-12-31
 20030223-M-Rotterdam-F-Max_Mirnyi-Raemon_Sluiter.html 2026-12-27
 20040817-M-Olympics-R32-Tomas_Berdych-Roger_Federer.html 2026-12-22
 20041107-M-Paris_Masters-F-Marat_Safin-Radek_Stepanek.html 2026-12-24
