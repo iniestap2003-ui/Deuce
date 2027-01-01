@@ -114,3 +114,4 @@ version 3
 20260525-M-Roland_Garros-R128-Andrea_Pellegrino-Flavio_Cobolli.html 2026-12-27
 20261005-M-Tokyo-SF-Valentin_Vacherot-Jiri_Lehecka.html 2026-12-27
 20261120-M-Tour_Finals-RR-Daniil_Medvedev-Frances_Tiafoe.html 2026-12-22
+20261213-M-NextGen_Finals-F-Martin_Landaluce-Darwin_Blanch.html 2027-01-01

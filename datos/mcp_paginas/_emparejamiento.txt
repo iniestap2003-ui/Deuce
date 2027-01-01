@@ -1,11 +1,9 @@
-páginas convertidas: 2331 · emparejadas con el archivo: 2326 · con análisis profundo: 2299
+páginas convertidas: 2334 · emparejadas con el archivo: 2331 · con análisis profundo: 2304
 
-sin pareja en el archivo (5):
+sin pareja en el archivo (3):
   19911025-M-US_Open-QF-Pete_Sampras-Boris_Becker.json
   20180511-M-Madrid_Masters-R16-Denis_Shapovalov-Kyle_Edmund.json
   20190331-M-Marbella_CH-F-Benoit_Paire-Pablo_Andujar.json
-  20260718-M-Gstaad-SF-Alexander_Shevchenko-Stefanos_Tsitsipas.json
-  20260924-M-Chengdu-R32-Alexander_Shevchenko-Hubert_Hurkacz.json
 
 no pasan el control de calidad (27):
   19970113-M-Australian_Open-R128-Carlos_Moya-Boris_Becker.json: su punto a punto no reproduce el resultado oficial 5-7 7-6(4) 2-6 6-1 6-4
